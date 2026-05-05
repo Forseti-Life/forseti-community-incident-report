@@ -1,3 +1,12 @@
-<!-- AUTOMATION VALIDATION: 2026-04-23 - automation of development confirmed for this repo -->
 # forseti-community-incident-report
-User-submitted incident reporting and moderation
+
+This repository is currently a placeholder for a standalone community incident reporting package or service.
+
+## Current state
+
+- repository scaffolding only
+- no application or module implementation is currently checked in
+
+## Intended role
+
+If activated, this repo should own the incident-reporting surface itself rather than broader platform concerns.
