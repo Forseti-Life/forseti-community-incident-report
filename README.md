@@ -1,12 +1,13 @@
-# forseti-community-incident-report
+# Community Incident Report Module
 
-This repository is currently a placeholder for a standalone community incident reporting package or service.
+This repository is the canonical standalone source for the `community_incident_report` Drupal module.
 
-## Current state
+## Scope
 
-- repository scaffolding only
-- no application or module implementation is currently checked in
+- incident reporting routes and permissions
+- Drupal module hooks and install logic
+- supporting JavaScript and service/controller code
 
-## Intended role
+## Repository role
 
-If activated, this repo should own the incident-reporting surface itself rather than broader platform concerns.
+Use this repository as the canonical editable module boundary for Forseti incident reporting functionality.
